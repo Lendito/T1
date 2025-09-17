@@ -1,0 +1,8 @@
+C:\PROGRAMACION\PruebaT1\PruebaT1\obj\Debug\PruebaT1.csproj.AssemblyReference.cache
+C:\PROGRAMACION\PruebaT1\PruebaT1\obj\Debug\PruebaT1.csproj.CoreCompileInputs.cache
+C:\PROGRAMACION\PruebaT1\PruebaT1\bin\Debug\PruebaT1.exe.config
+C:\PROGRAMACION\PruebaT1\PruebaT1\bin\Debug\PruebaT1.exe
+C:\PROGRAMACION\PruebaT1\PruebaT1\bin\Debug\PruebaT1.pdb
+C:\PROGRAMACION\PruebaT1\PruebaT1\obj\Debug\PruebaT1.exe
+C:\PROGRAMACION\PruebaT1\PruebaT1\obj\Debug\PruebaT1.pdb
+C:\PROGRAMACION\PruebaT1\PruebaT1\obj\Debug\PruebaT1.exe.config
